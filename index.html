@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(#ffd1dc, #ffe6ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#main {
+  text-align: center;
+  z-index: 2;
+  display: none;
+}
+
+h1 {
+  font-size: 48px;
+  color: #c9184a;
+}
+
+h2 {
+  font-size: 34px;
+  color: #c9184a;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  font-size: 20px;
+  padding: 14px 35px;
+  border-radius: 30px;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  background: #e9ecef;
+  position: absolute;
+}
+
+.quote {
+  margin-top: 40px;
+  font-style: italic;
+  color: #6c757d;
+}
+
+/* Fireworks scene */
+#fireworksScene {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #2a0a3d, #000);
+  overflow: hidden;
+  text-align: center;
+}
+
+.romantic-text {
+  position: relative;
+  z-index: 2;
+  margin-top: 18vh;
+  color: #ffd6e8;
+  font-size: 36px;
+  line-height: 1.4;
+  text-shadow: 0 0 25px rgba(255, 150, 200, 0.9);
+  animation: fadeIn 3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.firework {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  animation: explode 2.2s ease-out forwards;
+}
+
+@keyframes explode {
+  from { transform: scale(0); opacity: 1; }
+  to { transform: scale(30); opacity: 0; }
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 6s linear forwards;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Intro Page */
+#intro {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #1b0b2e, #000);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 10;
+}
+
+.intro-title {
+  font-size: 42px;
+  color: #ffd6e8;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(255, 182, 193, 0.8);
+}
+
+.intro-text {
+  font-size: 20px;
+  color: #f8c8dc;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 320px;
+}
+
+#openBtn {
+  font-size: 18px;
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 77, 109, 0.6);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro"> 
+  <h1 class="intro-title">Hey… 🌙</h1>
+
+  <p class="intro-text">
+    I made something for you.<br>
+    "I made this quietly…
+hoping it would make you smile"💗.<br>
+  </p>
+
+  <button id="openBtn">Tap to open 💌</button>
+</div>
+
+<div id="main">
+  <h1>❤️ Shrishti ❤️</h1>
+  <h2>Will you be my Valentine? 💖</h2>
+
+  <div class="buttons">
+    <button id="yes">Yes 🍁</button>
+    <button id="no">No 😌</button>
+  </div>
+
+  <p class="quote">
+    “Meeting you was like listening to a song for the first time and knowing right away it would be my favorite”
+  </p>
+</div>
+
+<div id="fireworksScene">
+  <h2 class="romantic-text">
+    Thank you, my sunflower 🌻<br><br>
+    Let’s go on a date this 14th Feb 💕<br>
+    and please don’t come up with a plan-cancel excuse this time 😄<br>
+    No cancelling, no excuses — just us ☺️
+  </h2>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+const main = document.getElementById("main");
+const fireworksScene = document.getElementById("fireworksScene");
+const intro = document.getElementById("intro");
+const openBtn = document.getElementById("openBtn");
+
+const messages = [
+"Really?","Try again!","You sure?","Haha nice try!","No escape!",
+"Nice try 😏","You can't escape","Still no? Really?",
+"You testing my patience 😉","Nope… not happening 💖",
+"I admire the confidence 😂","Denied ❌",
+"This button is tired 😵‍💫","Come on… don’t be like that 🥺",
+"My heart says YES for you 💓","Why you doing this to me 😭",
+"You know you want to 😌","Alright, last chance 😏",
+"At this point, just say yes 😌","Okay now you're just teasing 😭"
+];
+
+let count = 0;
+
+openBtn.addEventListener("click", () => {
+  intro.style.display = "none";
+  main.style.display = "block";
+});
+
+function moveButton() {
+  noBtn.innerText = messages[count % messages.length];
+  count++;
+
+  const x = Math.random() * (window.innerWidth - 120);
+  const y = Math.random() * (window.innerHeight - 60);
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+}
+
+noBtn.addEventListener("click", moveButton);
+
+yesBtn.addEventListener("click", () => {
+  main.style.display = "none";
+  fireworksScene.style.display = "block";
+  setInterval(createFirework, 350);
+  setInterval(createHeart, 800);
+});
+
+function createFirework() {
+  const fw = document.createElement("div");
+  fw.className = "firework";
+  const colors = ["#ffb3c6","#ffc8dd","#ffd6e8","#cdb4db"];
+  fw.style.background = colors[Math.floor(Math.random() * colors.length)];
+  fw.style.left = Math.random() * 100 + "vw";
+  fw.style.top = Math.random() * 60 + "vh";
+  fireworksScene.appendChild(fw);
+  setTimeout(() => fw.remove(), 2200);
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}
+</script>
+
+</body>
+</html>
